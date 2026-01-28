@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础颜色 -->
+    <color name="color_FFFFFF">#FFFFFF</color>
+    <color name="color_000000">#000000</color>
+    <color name="color_333333">#333333</color>
+    <color name="color_666666">#666666</color>
+    <color name="color_999999">#999999</color>
+    <color name="color_E8E8E8">#E8E8E8</color>
+    
+    <!-- 主题色 -->
+    <color name="color_FF8C3A">#FF8C3A</color>
+    <color name="color_44D7B6">#44D7B6</color>
+    <color name="color_FFA726">#FFA726</color>
+    
+    <!-- 渐变色 -->
+    <color name="color_gradient_start">#FFF9E6</color>
+    <color name="color_gradient_end">#FFEDD6</color>
+    
+    <!-- 背景色 -->
+    <color name="color_background">#E3F2FD</color>
+</resources>

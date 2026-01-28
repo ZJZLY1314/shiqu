@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 主色调 -->
+    <color name="color_1E90FF">#1E90FF</color>
+    <color name="color_333333">#333333</color>
+    <color name="color_666666">#666666</color>
+    <color name="color_999999">#999999</color>
+    
+    <!-- 背景色 -->
+    <color name="white">#FFFFFF</color>
+    <color name="color_F5F5F5">#F5F5F5</color>
+    <color name="color_E0E0E0">#E0E0E0</color>
+    
+    <!-- 状态标签背景色 -->
+    <color name="color_4DB8FF">#4DB8FF</color>
+    <color name="color_FFA726">#FFA726</color>
+    <color name="color_66BB6A">#66BB6A</color>
+    
+    <!-- 透明色 -->
+    <color name="transparent">#00000000</color>
+    
+    <!-- 半透明色 -->
+    <color name="color_50000000">#50000000</color>
+    
+    <!-- Material Design默认色 -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+</resources>

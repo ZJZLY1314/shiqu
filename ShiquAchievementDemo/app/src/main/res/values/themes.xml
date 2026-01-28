@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ShiquAchievement" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_FF8C3A</item>
+        <item name="colorPrimaryVariant">@color/color_FFA726</item>
+        <item name="colorOnPrimary">@color/color_FFFFFF</item>
+        <item name="colorSecondary">@color/color_44D7B6</item>
+        <item name="colorSecondaryVariant">@color/color_44D7B6</item>
+        <item name="colorOnSecondary">@color/color_FFFFFF</item>
+        <item name="android:statusBarColor">@color/color_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

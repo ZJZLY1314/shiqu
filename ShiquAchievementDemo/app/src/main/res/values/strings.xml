@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">适趣思维导引</string>
+    
+    <!-- 通用 -->
+    <string name="string_back">返回</string>
+    <string name="string_help">帮助</string>
+    <string name="string_mascot">吉祥物</string>
+    
+    <!-- 成长记录 -->
+    <string name="string_growth_record">成长记录</string>
+    <string name="string_filter_month">近一个月</string>
+    <string name="string_filter_all">全部</string>
+    
+    <!-- 思维能力分析 -->
+    <string name="string_ability_analysis">思维能力分析</string>
+    <string name="string_level_l1">-L1</string>
+    <string name="string_ability_communication">数学交流</string>
+    <string name="string_ability_reasoning">数学推理</string>
+    <string name="string_ability_calculation">运算能力</string>
+    <string name="string_ability_spatial">空间观念</string>
+    <string name="string_ability_modeling">数学建模</string>
+    
+    <!-- 汇总信息 -->
+    <string name="string_summary_default">太棒了，截至目前，你已累计学习0时0分，题目总正确率为0.0%，一起继续探索知识的宝库吧！</string>
+</resources>

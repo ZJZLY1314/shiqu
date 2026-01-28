@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">适趣高阶英语</string>
+    <string name="string_library_title">文库</string>
+    <string name="string_lexile_label">难度值：</string>
+    <string name="string_lexile_all">全部</string>
+    <string name="string_loading">加载中…</string>
+    <string name="string_no_more_data">没有更多数据了</string>
+    <string name="string_load_failed">加载失败，请重试</string>
+</resources>
